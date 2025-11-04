@@ -3,17 +3,22 @@ templateKey: 'about-page'
 path: /about
 title: About our values
 ---
-### Shade-grown coffee
-Coffee is a small tree or shrub that grows in the forest understory in its wild form, and traditionally was grown commercially under other trees that provided shade. The forest-like structure of shade coffee farms provides habitat for a great number of migratory and resident species.
+### Innovation and Creativity
 
-### Single origin
-Single-origin coffee is coffee grown within a single known geographic origin. Sometimes, this is a single farm or a specific collection of beans from a single country. The name of the coffee is then usually the place it was grown to whatever degree available.
+Teknik Informatika bukan hanya tentang menulis kode, tetapi tentang menciptakan solusi baru melalui teknologi. Kami mendorong inovasi dalam setiap proyek — mulai dari pengembangan aplikasi, kecerdasan buatan, hingga sistem cerdas yang mampu membantu kehidupan manusia menjadi lebih mudah dan efisien.
 
-### Sustainable farming
-Sustainable agriculture is farming in sustainable ways based on an understanding of ecosystem services, the study of relationships between organisms and their environment. What grows where and how it is grown are a matter of choice and careful consideration for nature and communities.
+### Continuous Learning
 
-### Direct sourcing
-Direct trade is a form of sourcing practiced by some coffee roasters. Advocates of direct trade practices promote direct communication and price negotiation between buyer and farmer, along with systems that encourage and incentivize quality.
+Dunia teknologi berkembang setiap hari. Karena itu, kami menjunjung tinggi semangat belajar tanpa henti. Kami selalu terbuka terhadap teknologi baru, tren industri, serta cara-cara baru untuk meningkatkan kemampuan di bidang pemrograman, keamanan siber, dan data science.
 
-### Reinvest profits
-We want to truly empower the communities that bring amazing coffee to you. That’s why we reinvest 20% of our profits into farms, local businesses and schools everywhere our coffee is grown. You can see the communities grow and learn more about coffee farming on our blog.
+### Collaboration and Community
+
+Kami percaya bahwa inovasi terbaik lahir dari kerja sama. Dalam Teknik Informatika, kolaborasi antara mahasiswa, dosen, dan komunitas teknologi menjadi kunci untuk membangun ekosistem digital yang kuat dan berkelanjutan.
+
+### Ethical Technology
+
+Teknologi harus digunakan untuk kebaikan. Kami berkomitmen untuk mengembangkan sistem dan aplikasi yang menghormati privasi, keamanan, serta nilai-nilai kemanusiaan. Etika digital menjadi fondasi dalam setiap langkah kami.
+
+### Contributing to Society
+
+Tujuan akhir dari teknologi adalah membantu manusia. Melalui proyek dan riset yang kami lakukan, kami ingin memberikan dampak positif bagi masyarakat, membangun solusi nyata, dan menjadi bagian dari kemajuan teknologi yang berkeadilan.

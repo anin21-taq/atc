@@ -1,33 +1,47 @@
 ---
 templateKey: blog-post
-title: Making sense of the SCAA’s new Flavor Wheel
-date: 2016-12-17T15:04:10.000Z
+title: "Menyelami Dunia Informatika: Fondasi Teknologi Modern"
+date: 2017-01-04T15:04:10.000Z
 featuredpost: false
-featuredimage: /img/flavor_wheel.jpg
-description: The Coffee Taster’s Flavor Wheel, the official resource used by coffee tasters, has been revised for the first time this year.
+featuredimage: /img/campus.png
+description: Informatika adalah bidang ilmu yang berfokus pada pengolahan data, teknologi komputer, dan inovasi digital untuk memecahkan berbagai masalah di dunia nyata.
 tags:
-  - flavor
-  - tasting
+  - informatika
+  - teknologi
+  - komputer
 ---
-![flavor wheel](/img/flavor_wheel.jpg)
+![chemex](/img/campus.png)
 
-The SCAA updated the wheel to reflect the finer nuances needed to describe flavors more precisely. The new descriptions are more detailed and hence allow cuppers to distinguish between more flavors.
+Bidang **Informatika** adalah salah satu cabang ilmu yang paling cepat berkembang di era modern. Ilmu ini mempelajari bagaimana data diolah, disimpan, dan dikomunikasikan menggunakan komputer serta sistem digital. Mulai dari pengembangan perangkat lunak hingga kecerdasan buatan, informatika menjadi tulang punggung dari berbagai inovasi teknologi yang kita nikmati saat ini.
 
-While this is going to be a big change for professional coffee tasters, it means a lot to you as a consumer as well. We’ll explain how the wheel came to be, how pros use it and what the flavors actually mean.
 
-## What the updates mean to you
+## Apa Itu Informatika?
 
-The Specialty Coffee Association of America (SCAA), founded in 1982, is a non-profit trade organization for the specialty coffee industry. With members located in more than 40 countries, SCAA represents every segment of the specialty coffee industry, including:
+Secara umum, informatika adalah ilmu yang berfokus pada **pengolahan informasi menggunakan teknologi komputer**. Cakupan ilmu ini sangat luas, meliputi:
 
-* producers
-* roasters
-* importers/exporters
-* retailers
-* manufacturers
-* baristas
+* Pemrograman komputer  
+* Jaringan dan keamanan siber  
+* Kecerdasan buatan (AI)  
+* Sistem basis data  
+* Analisis data dan big data  
+* Rekayasa perangkat lunak  
 
-For over 30 years, SCAA has been dedicated to creating a vibrant specialty coffee community by recognizing, developing and promoting specialty coffee. SCAA sets and maintains quality standards for the industry, conducts market research, and provides education, training, resources, and business services for its members.
+Informatika tidak hanya mempelajari bagaimana komputer bekerja, tetapi juga bagaimana teknologi dapat digunakan untuk membantu manusia dalam kehidupan sehari-hari.
 
-Coffee cupping, or coffee tasting, is the practice of observing the tastes and aromas of brewed coffee. It is a professional practice but can be done informally by anyone or by professionals known as "Q Graders". A standard coffee cupping procedure involves deeply sniffing the coffee, then loudly slurping the coffee so it spreads to the back of the tongue.
+## Mengapa Informatika Penting?
 
-The coffee taster attempts to measure aspects of the coffee's taste, specifically the body (the texture or mouthfeel, such as oiliness), sweetness, acidity (a sharp and tangy feeling, like when biting into an orange), flavour (the characters in the cup), and aftertaste. Since coffee beans embody telltale flavours from the region where they were grown, cuppers may attempt to identify the coffee's origin.
+Informatika memiliki peranan vital dalam hampir semua aspek kehidupan. Contohnya:
+
+* Di bidang **kesehatan**, sistem informasi rumah sakit membantu pengelolaan data pasien.  
+* Dalam **pendidikan**, platform e-learning memungkinkan siswa belajar di mana saja.  
+* Di sektor **bisnis**, analisis data membantu perusahaan membuat keputusan strategis.  
+
+Teknologi informatika juga mendukung perkembangan **Internet of Things (IoT)**, **cloud computing**, dan **kecerdasan buatan**, yang menjadi pondasi revolusi industri 4.0.
+
+## Masa Depan Informatika
+
+Seiring kemajuan teknologi, bidang informatika akan terus berkembang. Pekerjaan seperti **data scientist**, **cyber security analyst**, dan **AI engineer** semakin diminati di seluruh dunia. Dengan keterampilan informatika yang kuat, seseorang dapat berkontribusi pada inovasi yang membentuk masa depan digital.
+
+---
+
+Informatika bukan hanya tentang komputer — tetapi tentang **bagaimana kita memanfaatkan teknologi untuk menciptakan solusi dan kemudahan bagi manusia.**

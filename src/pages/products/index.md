@@ -1,101 +1,89 @@
 ---
 templateKey: 'product-page'
 path: /products
-title: Our Coffee
-image: /img/jumbotron.jpg
-heading: Great coffee with a conscience
+title:
+image: /img/INFORMAYIKAA.png
+heading: Empowering the Future with Technology
 description: >-
-  Kaldi is the ultimate spot for coffee lovers who want to learn about their
-  java’s origin and support the farmers that grew it. We take coffee production,
-  roasting and brewing seriously and we’re glad to pass that knowledge to
-  anyone.
+  Teknik Informatika adalah bidang yang menggabungkan logika, kreativitas, dan teknologi
+  untuk menciptakan solusi digital yang bermanfaat bagi masyarakat. Kami berfokus pada
+  pengembangan perangkat lunak, kecerdasan buatan, keamanan siber, dan sistem cerdas
+  untuk membangun masa depan yang lebih inovatif dan efisien.
 intro:
   blurbs:
-    - image: /img/coffee.png
+    - image: /img/product.png
       text: >
-        We sell green and roasted coffee beans that are sourced directly from
-        independent farmers and farm cooperatives. We’re proud to offer a
-        variety of coffee beans grown with great care for the environment and
-        local communities. Check our post or contact us directly for current
-        availability.
-    - image: /img/coffee-gear.png
+        Kami mempelajari berbagai bahasa pemrograman seperti Python, Java, dan JavaScript
+        untuk menciptakan aplikasi, website, serta sistem berbasis teknologi yang dapat
+        digunakan dalam berbagai bidang kehidupan.
+    - image: /img/ai.png
       text: >
-        We offer a small, but carefully curated selection of brewing gear and
-        tools for every taste and experience level. No matter if you roast your
-        own beans or just bought your first french press, you’ll find a gadget
-        to fall in love with in our shop.
-    - image: /img/tutorials.png
+        Kecerdasan Buatan (AI) adalah salah satu fokus utama kami. Melalui pembelajaran mesin
+        dan analisis data, kami mengembangkan sistem yang mampu berpikir dan belajar layaknya manusia.
+    - image: /img/network.png
       text: >
-        Love a great cup of coffee, but never knew how to make one? Bought a
-        fancy new Chemex but have no clue how to use it? Don't worry, we’re here
-        to help. You can schedule a custom 1-on-1 consultation with our baristas
-        to learn anything you want to know about coffee roasting and brewing.
-        Email us or call the store for details.
-    - image: /img/meeting-space.png
+        Di bidang jaringan komputer, kami memahami cara kerja infrastruktur digital modern,
+        mulai dari sistem komunikasi data hingga keamanan jaringan.
+    - image: /img/collab.png
       text: >
-        We believe that good coffee has the power to bring people together.
-        That’s why we decided to turn a corner of our shop into a cozy meeting
-        space where you can hang out with fellow coffee lovers and learn about
-        coffee making techniques. All of the artwork on display there is for
-        sale. The full price you pay goes to the artist.
-  heading: What we offer
+        Kolaborasi adalah inti dari inovasi. Kami bekerja sama dalam tim untuk merancang
+        proyek dan solusi digital yang bermanfaat bagi masyarakat luas.
+  heading: What We Offer
   description: >
-    Kaldi is the ultimate spot for coffee lovers who want to learn about their
-    java’s origin and support the farmers that grew it. We take coffee
-    production, roasting and brewing seriously and we’re glad to pass that
-    knowledge to anyone. This is an edit via identity...
+    Teknik Informatika menawarkan lebih dari sekadar pembelajaran teknologi.
+    Kami menggabungkan teori, praktik, dan riset untuk menciptakan inovasi nyata di dunia digital.
+    Mahasiswa dilatih untuk berpikir kritis, berinovasi, dan siap menghadapi tantangan industri teknologi global.
 main:
-  heading: Great coffee with no compromises
+  heading: Technology with Purpose
   description: >
-    We hold our coffee to the highest standards from the shrub to the cup.
-    That’s why we’re meticulous and transparent about each step of the coffee’s
-    journey. We personally visit each farm to make sure the conditions are
-    optimal for the plants, farmers and the local environment.
+    Kami berkomitmen untuk mengembangkan teknologi yang tidak hanya canggih, tetapi juga bermanfaat.
+    Melalui penelitian, proyek, dan kolaborasi industri, kami membangun solusi yang menjawab
+    kebutuhan masyarakat dan mendukung kemajuan dunia digital.
   image1:
-    alt: A close-up of a paper filter filled with ground coffee
-    image: /img/products-grid3.jpg
+    alt: Mahasiswa sedang belajar pemrograman di laboratorium komputer
+    image: /img/Lab.png
   image2:
-    alt: A green cup of a coffee on a wooden table
-    image: /img/products-grid2.jpg
+    alt: Diagram jaringan komputer dan server
+    image: /img/network-lab.png
   image3:
-    alt: Coffee beans
-    image: /img/products-grid1.jpg
+    alt: Tampilan antarmuka aplikasi buatan mahasiswa
+    image: /img/app.png
 testimonials:
-  - author: Elisabeth Kaurismäki
+  - author: Dwi Ananda
     quote: >-
-      The first time I tried Kaldi’s coffee, I couldn’t even believe that was
-      the same thing I’ve been drinking every morning.
-  - author: Philipp Trommler
+      Belajar Teknik Informatika membuat saya memahami bagaimana teknologi bisa
+      memecahkan masalah nyata. Setiap proyek selalu menantang dan penuh inovasi.
+  - author: Rafi Kurniawan
     quote: >-
-      Kaldi is the place to go if you want the best quality coffee. I love their
-      stance on empowering farmers and transparency.
-full_image: /img/products-full-width.jpg
+      Jurusan ini bukan hanya tentang coding, tapi juga tentang berpikir kreatif,
+      berkolaborasi, dan berkontribusi melalui teknologi.
+full_image: /img/campus.png
 pricing:
-  heading: Monthly subscriptions
+  heading: Learning Programs
   description: >-
-    We make it easy to make great coffee a part of your life. Choose one of our
-    monthly subscription plans to receive great coffee at your doorstep each
-    month. Contact us about more details and payment info.
+    Kami menawarkan berbagai program pembelajaran dan pelatihan untuk meningkatkan
+    kemampuan di bidang teknologi informasi. Setiap program dirancang untuk menyesuaikan
+    tingkat pemahaman dan kebutuhan peserta.
   plans:
-    - description: Perfect for the drinker who likes to enjoy 1-2 cups per day.
+    - description: Program dasar untuk memahami logika, algoritma, dan dasar-dasar pemrograman.
       items:
-        - 3 lbs of coffee per month
-        - Green or roasted beans"
-        - One or two varieties of beans"
-      plan: Small
-      price: '50'
-    - description: 'Great for avid drinkers, java-loving couples and bigger crowds'
+        - Pengantar Pemrograman (Python, C++)
+        - Dasar Jaringan dan Keamanan
+        - Algoritma dan Struktur Data
+      plan: Beginner
+      price: ' 100.000'
+    - description: Program lanjutan untuk pengembangan aplikasi, database, dan sistem berbasis AI.
       items:
-        - 6 lbs of coffee per month
-        - Green or roasted beans
-        - Up to 4 different varieties of beans
-      plan: Big
-      price: '80'
-    - description: Want a few tiny batches from different varieties? Try our custom plan
+        - Web & Mobile Development
+        - Database Management
+        - Artificial Intelligence
+      plan: Intermediate
+      price: ' 500.000'
+    - description: Program profesional untuk riset, proyek industri, dan startup teknologi.
       items:
-        - Whatever you need
-        - Green or roasted beans
-        - Unlimited varieties
-      plan: Custom
-      price: '??'
+        - Advanced Software Engineering
+        - Cloud Computing & Cybersecurity
+        - Capstone Project / Internship
+      plan: Professional
+      price: ' 1.000.000'
 ---

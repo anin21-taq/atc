@@ -1,50 +1,34 @@
 ---
 templateKey: index-page
-title: Great coffee with a conscience
-image: /img/home-jumbotron.jpg
-heading: Great coffee with a conscience
-subheading: Support sustainable farming while enjoying a cup
+image: /img/Design3.png
+heading: Continuous Learning
+
 mainpitch:
-  title: Why Kaldi
+  title: Innovation and Creativity
   description: >
-    Kaldi is the coffee store for everyone who believes that great coffee
-    shouldn't just taste good, it should do good too. We source all of our beans
-    directly from small scale sustainable farmers and make sure part of the
-    profits are reinvested in their communities.
+    Teknik Informatika bukan hanya tentang menulis kode, tetapi tentang menciptakan solusi baru melalui teknologi. Kami mendorong inovasi dalam setiap proyek — mulai dari pengembangan aplikasi, kecerdasan buatan, hingga sistem cerdas yang mampu membantu kehidupan manusia menjadi lebih mudah dan efisien.
 description: >-
-  Kaldi is the ultimate spot for coffee lovers who want to learn about their
-  java’s origin and support the farmers that grew it. We take coffee production,
-  roasting and brewing seriously and we’re glad to pass that knowledge to
+ Dunia teknologi berkembang setiap hari. Karena itu, kami menjunjung tinggi semangat belajar tanpa henti. Kami selalu terbuka terhadap teknologi baru, tren industri, serta cara-cara baru untuk meningkatkan kemampuan di bidang pemrograman, keamanan siber, dan data science.
   anyone.
 intro:
   blurbs:
-    - image: /img/coffee.png
+    - image: /img/product.png
       text: >
-        We sell green and roasted coffee beans that are sourced directly from
-        independent farmers and farm cooperatives. We’re proud to offer a
-        variety of coffee beans grown with great care for the environment and
-        local communities. Check our post or contact us directly for current
-        availability.
-    - image: /img/coffee-gear.png
+        Kami mempelajari berbagai bahasa pemrograman seperti Python, Java, dan JavaScript
+        untuk menciptakan aplikasi, website, serta sistem berbasis teknologi yang dapat
+        digunakan dalam berbagai bidang kehidupan.
+    - image: /img/ai.png
       text: >
-        We offer a small, but carefully curated selection of brewing gear and
-        tools for every taste and experience level. No matter if you roast your
-        own beans or just bought your first french press, you’ll find a gadget
-        to fall in love with in our shop.
-    - image: /img/tutorials.png
+        Kecerdasan Buatan (AI) adalah salah satu fokus utama kami. Melalui pembelajaran mesin
+        dan analisis data, kami mengembangkan sistem yang mampu berpikir dan belajar layaknya manusia.
+    - image: /img/network.png
       text: >
-        Love a great cup of coffee, but never knew how to make one? Bought a
-        fancy new Chemex but have no clue how to use it? Don't worry, we’re here
-        to help. You can schedule a custom 1-on-1 consultation with our baristas
-        to learn anything you want to know about coffee roasting and brewing.
-        Email us or call the store for details.
-    - image: /img/meeting-space.png
+        Di bidang jaringan komputer, kami memahami cara kerja infrastruktur digital modern,
+        mulai dari sistem komunikasi data hingga keamanan jaringan.
+    - image: /img/collab.png
       text: >
-        We believe that good coffee has the power to bring people together.
-        That’s why we decided to turn a corner of our shop into a cozy meeting
-        space where you can hang out with fellow coffee lovers and learn about
-        coffee making techniques. All of the artwork on display there is for
-        sale. The full price you pay goes to the artist.
+        Kolaborasi adalah inti dari inovasi. Kami bekerja sama dalam tim untuk merancang
+        proyek dan solusi digital yang bermanfaat bagi masyarakat luas.
   heading: What we offer
   description: >
     Kaldi is the ultimate spot for coffee lovers who want to learn about their
@@ -59,12 +43,12 @@ main:
     journey. We personally visit each farm to make sure the conditions are
     optimal for the plants, farmers and the local environment.
   image1:
-    alt: A close-up of a paper filter filled with ground coffee
-    image: /img/products-grid3.jpg
+    alt: Mahasiswa sedang belajar pemrograman di laboratorium komputer
+    image: /img/Lab.png
   image2:
-    alt: A green cup of a coffee on a wooden table
-    image: /img/products-grid2.jpg
+    alt: Diagram jaringan komputer dan server
+    image: /img/network-lab.png
   image3:
-    alt: Coffee beans
-    image: /img/products-grid1.jpg
+    alt: Tampilan antarmuka aplikasi buatan mahasiswa
+    image: /img/app.png
 ---

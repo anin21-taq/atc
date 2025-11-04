@@ -9,7 +9,7 @@ import Pricing from "../components/Pricing";
 import PreviewCompatibleImage from "../components/PreviewCompatibleImage";
 import FullWidthImage from "../components/FullWidthImage";
 
-// eslint-disable-next-line
+// Template
 export const ProductPageTemplate = ({
   image,
   title,
@@ -27,6 +27,7 @@ export const ProductPageTemplate = ({
   return (
     <div className="content">
       <FullWidthImage img={heroImage} title={title} />
+
       <section className="section section--gradient">
         <div className="container">
           <div className="section">
@@ -38,9 +39,11 @@ export const ProductPageTemplate = ({
                 <p>{description}</p>
               </div>
             </div>
+
             <div className="columns">
               <div className="column is-10 is-offset-1">
-                <Features gridItems={intro.blurbs} /> 
+                <Features gridItems={intro.blurbs} />
+
                 <div className="columns">
                   <div className="column is-7">
                     <h3 className="has-text-weight-semibold is-size-3">
@@ -49,6 +52,7 @@ export const ProductPageTemplate = ({
                     <p>{main.description}</p>
                   </div>
                 </div>
+
                 <div className="tile is-ancestor">
                   <div className="tile is-vertical">
                     <div className="tile">
@@ -70,13 +74,16 @@ export const ProductPageTemplate = ({
                     </div>
                   </div>
                 </div>
+
                 <Testimonials testimonials={testimonials} />
               </div>
             </div>
           </div>
         </div>
       </section>
+
       <FullWidthImage img={fullWidthImage} imgPosition={"bottom"} />
+
       <section className="section section--gradient">
         <div className="container">
           <div className="section">
@@ -120,6 +127,7 @@ ProductPageTemplate.propTypes = {
   }),
 };
 
+// Page wrapper
 const ProductPage = ({ data }) => {
   const { frontmatter } = data.markdownRemark;
 
@@ -150,6 +158,7 @@ ProductPage.propTypes = {
 
 export default ProductPage;
 
+// ✅ FIXED GRAPHQL QUERY
 export const productPageQuery = graphql`
   query ProductPage($id: String!) {
     markdownRemark(id: { eq: $id }) {
@@ -207,11 +216,9 @@ export const productPageQuery = graphql`
           quote
         }
 
-        full_image {
-          childImageSharp {
-            gatsbyImageData(quality: 100, layout: FULL_WIDTH)
-          }
-        }
+        # FIX: ubah dari objek jadi string biasa
+        full_image
+
         pricing {
           heading
           description
